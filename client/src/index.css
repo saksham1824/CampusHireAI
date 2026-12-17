@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Helvetica Neue", sans-serif;
+  --color-ink: #14221b;
+  --color-paper: #f3f0e8;
+  --color-accent: #0f6e56;
+  --color-line: #d9d3c7;
+}
